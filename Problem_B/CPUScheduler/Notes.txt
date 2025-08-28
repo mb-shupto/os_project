@@ -1,0 +1,13 @@
+To create a CPU scheduler simulator with a multilevel queue structure, I designed a system that manages processes across multiple priority-based queues, each with its own scheduling algorithm (Round Robin, Priority Scheduling, or FIFO). The simulation tracks process arrival, movement between queues based on priority, and performance metrics like CPU utilization, throughput, turnaround time, and waiting time. I implemented this in C++ for its balance of performance and control, suitable for a simulation project.
+
+Multilevel Queue Structure: Defined three queues—high priority (Round Robin), medium priority (Priority Scheduling), and low priority (FIFO)—to handle real-time, interactive, and batch processes, respectively.
+Queue Scheduling Algorithms: Each queue uses its specified algorithm:
+
+Round Robin (high priority): Allocates a fixed time quantum (e.g., 2 units) to each process.
+Priority Scheduling (medium priority): Executes based on assigned priority values.
+FIFO (low priority): Processes in order of arrival.
+
+
+Process Arrival and Movement: Simulated processes arrive with random arrival times, burst times, and priorities, moving to higher queues if their priority increases (e.g., interactive processes gaining urgency).
+Performance Metrics: Calculated CPU utilization (percentage of time CPU is busy), throughput (processes completed per unit time), turnaround time (from arrival to finish), and waiting time (time in ready queue).
+Preemptive vs. Non-Preemptive: Implemented a preemptive model, allowing higher-priority processes to interrupt lower-priority ones.

@@ -1,0 +1,9 @@
+In Visual Studio, click "Build" > "Build Solution" (or press Ctrl+Shift+B). This compiles the code using the Windows SDK.
+
+If successful, run it by clicking "Debug" > "Start Without Debugging" (or press Ctrl+F5).
+
+The console will start printing mouse positions continuously.
+
+To test focus loss: Minimize or switch to another window—the positions should still update when you check back (move the mouse to see changes).
+
+To stop: Press Ctrl+C in the console window.
